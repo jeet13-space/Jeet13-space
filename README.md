@@ -10,7 +10,7 @@
 💡 Passionate about **creating data-driven solutions** and automating everyday tasks  
 💻 Experienced in **Python**, with interest in data analytics and backend development  
 📊 Enjoy analyzing **customer behavior, revenue trends, and business insights**  
-📫 Reach me at **jeetjoshi@gmail.com** *(replace with your actual email)*  
+📫 Reach me at **jeetjoshi1323@gmail.com**  
 ⚡ Fun fact: I love turning coffee ☕ into clean, functional code!  
 
 ---
